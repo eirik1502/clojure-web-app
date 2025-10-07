@@ -1,0 +1,11 @@
+#kaocha/v1
+{:tests
+ [{:id :unit
+   :test-paths ["test"]
+   :ns-patterns ["-test$" "unit.*"]
+   :source-paths ["src"]}
+  {:id :integration
+   :test-paths ["test"]
+   :ns-patterns ["-test$" "integration.*"]
+   :source-paths ["src"]
+   :kaocha.plugin/print-test-plan? false}]}
