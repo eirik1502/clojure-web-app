@@ -2,10 +2,10 @@
 {:tests
  [{:id :unit
    :test-paths ["test"]
-   :ns-patterns ["-test$" "unit.*"]
+   :ns-patterns ["app.unit.*-test$"]
    :source-paths ["src"]}
   {:id :integration
    :test-paths ["test"]
-   :ns-patterns ["-test$" "integration.*"]
+   :ns-patterns ["app.integration.*-test$"]
    :source-paths ["src"]
    :kaocha.plugin/print-test-plan? false}]}
